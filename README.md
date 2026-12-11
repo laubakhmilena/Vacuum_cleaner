@@ -1,6 +1,18 @@
 # Пылесос Пыслей
 
-<img src="screenshots/menu-mobile-320x430.png" alt="Главное меню игры на мобильном экране" width="320">
+![Главное меню и ежедневный бонус](docs/screenshots/01-main-menu.webp)
+
+<details>
+<summary>Улучшения, игровой раунд и результат</summary>
+
+![Экран улучшений](docs/screenshots/02-upgrades.webp)
+
+![Раунд: очки, комбо и умный магнит](docs/screenshots/03-vacuum-run.webp)
+
+![Итоги настоящего раунда](docs/screenshots/04-run-results.webp)
+
+</details>
+
 
 ## Краткое описание
 
