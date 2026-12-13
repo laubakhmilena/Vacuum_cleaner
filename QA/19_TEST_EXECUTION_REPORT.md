@@ -1,52 +1,17 @@
-# 19 — Test Execution Report
+# Итоги проверки «Пылесоса Пыслей»
 
-**Build:** `TV-cc6576a5764a`  
-**Execution date:** 2026-07-17
+**Сборка:** `TV-cc6576a5764a`. **Дата:** 17 июля 2026 года. Результат относится к этой сборке, а не к версии на модерации.
 
-## Scope executed
+Из 83 сценариев **27 прошли, 5 не прошли, 2 были заблокированы, 49 не запускались**. Часть результатов получена с подготовленным игровым состоянием; они не описывают полное прохождение вручную.
 
-Static syntax/DOM/CSS checks; isolated browser interactions for launch/localization/daily/navigation/core math/state/save/audio setting/boosters/reward fallback/viewports/touch; evidence screenshots.
-
-## Metrics
-
-| Metric | Count |
+| Что проверяли | Результат |
 | --- | --- |
-| Total test cases | 83 |
-| Passed | 27 |
-| Failed | 5 |
-| Blocked | 2 |
-| Not Run | 49 |
-| Not Applicable | 0 |
+| Очки, урон, бонус и перезапуск | Отдельные проверки прошли. Полный раунд обычным способом не проверен |
+| Повреждённое сохранение | Нечитаемый файл обработан. Часть неверных данных внутри читаемого сохранения вызвала проблему |
+| Реклама и награды | Проверка награды без успешного просмотра выявила ошибку. Реальную рекламу не проверяли |
+| Усиления и выход из игры | Усиление включилось, но обнаружена проблема при выходе |
+| Интерфейс и звук | Отключение звука сохранилось; на краях экрана были обрезанные элементы. Сам звук на слух не проверяли |
 
-**Pass rate of executed product tests:** `27 / (27 + 5) = 84.4%`. Blocked and Not Run are excluded from denominator and shown separately.
+По итогам этой версии подтверждены четыре дефекта. Пять непройденных проверок и четыре дефекта — разные числа: одну проблему могут выявить разные сценарии. Перед выпуском той сборки требовалось исправить проблемы с наградой и сохранением, затем перепроверить пакет и платформу.
 
-## Results by module
-
-| Module | Key result |
-| --- | --- |
-| Launch/Build | Static PASS; direct/platform launch blocked |
-| Core | Scoring/damage/bonus/gameOver/restart PASS; natural full cycle NOT_RUN |
-| Save | Invalid JSON PASS; structured corruption FAIL BUG-001 |
-| Ads | Fallback reward integrity FAIL BUG-002; real ads BLOCKED |
-| Boosters/Economy | Activation PASS; exit loss FAIL BUG-004 |
-| UI/Compatibility | Viewport/scroll PASS partial; edge clipping FAIL BUG-003 |
-| Audio | Mute persistence PASS; audible/background NOT_RUN |
-| Localization | Main RU/EN PASS; full audit NOT_RUN |
-| Performance | Simulated state stress PASS; FPS/memory NOT_RUN |
-
-## Defects
-
-- Confirmed: 4 (`S2=2`, `S3=1`, `S4=1`; `P0=1`, `P1=2`, `P2=1`).
-- Potential defects: 4, separated in Bug Reports.
-
-## Smoke / critical path / regression
-
-Smoke is incomplete and fails save resilience. Injected critical logic path passed, but natural-play and real input/platform paths are not complete. No full regression performed.
-
-## Confidence
-
-Medium for deterministic client logic; low for release/platform/performance/accessibility because environments unavailable.
-
-## Recommendation
-
-NO-GO. Fix BUG-002 and BUG-001; confirm package and run real Yandex tests; then retest BUG-004/003 and execute Critical/Core Regression.
+[Список дефектов](14_BUG_REPORTS.md) · [Первоначальный отчёт](https://github.com/laubakhmilena/Vacuum_cleaner/blob/8bf0c7fdc46c86d9017239a06d1664d87976c8dd/QA/19_TEST_EXECUTION_REPORT.md)
