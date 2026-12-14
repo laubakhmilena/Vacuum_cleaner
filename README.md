@@ -3,7 +3,7 @@
 ![Главное меню и ежедневный бонус](docs/screenshots/01-main-menu.webp)
 
 <details>
-<summary>Улучшения, игровой раунд и результат</summary>
+<summary>Другие игровые экраны</summary>
 
 ![Экран улучшений](docs/screenshots/02-upgrades.webp)
 
@@ -13,6 +13,10 @@
 
 </details>
 
+
+## Быстрые ссылки
+
+[Запуск](#запуск) · [Проверки](QA/README.md) · [Портфолио](https://github.com/laubakhmilena/laubakhmilena#readme)
 
 ## Работа над проектом
 
